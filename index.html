@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">LaundryPro</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+
+        <div class="user">Khushi</div>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Revitalize Your Clothes with Expert Laundry Services!</h1>
+
+            <p>
+                Professional laundry and dry-cleaning services
+                for your daily needs.
+            </p>
+
+            <button onclick="scrollToBooking()">
+                Book a Service Today
+            </button>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/3025/3025546.png">
+        </div>
+
+    </section>
+
+    <section class="overview">
+
+        <div>
+            <h2>15+</h2>
+            <p>Laundry Services</p>
+        </div>
+
+        <div>
+            <h2>240+</h2>
+            <p>Happy Customers</p>
+        </div>
+
+        <div>
+            <h2>2+</h2>
+            <p>Years Experience</p>
+        </div>
+
+    </section>
+
+    <section id="services" class="booking-section">
+
+        <div class="left">
+
+            <h2>Our Services</h2>
+
+            <div id="serviceList"></div>
+
+        </div>
+
+        <div class="right">
+
+            <h2>Added Items</h2>
+
+            <ul id="cart"></ul>
+
+            <h3>Total: ₹<span id="total">0</span></h3>
+
+            <div class="form">
+
+                <h2>Book Now</h2>
+
+                <input type="text" id="name" placeholder="Full Name">
+
+                <input type="email" id="email" placeholder="Email">
+
+                <input type="tel" id="phone" placeholder="Phone Number">
+
+                <button onclick="bookService()">
+                    Book Now
+                </button>
+
+                <p id="message"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="about" class="quality">
+
+        <h2>Why Choose Us?</h2>
+
+        <p>
+            Premium laundry services, quick turnaround time,
+            affordable pricing and customer satisfaction.
+        </p>
+
+    </section>
+
+    <section class="newsletter">
+
+        <h2>Subscribe To Newsletter</h2>
+
+        <input type="text" placeholder="Your Name">
+
+        <input type="email" placeholder="Your Email">
+
+        <button onclick="subscribe()">
+            Subscribe
+        </button>
+
+    </section>
+
+    <footer id="contact">
+
+        <h3>LaundryPro</h3>
+
+        <p>About Us</p>
+        <p>Services</p>
+        <p>Contact Us</p>
+
+        <p>Follow Us</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

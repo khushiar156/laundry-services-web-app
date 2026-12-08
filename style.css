@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:60px;
+}
+
+.hero-text{
+    width:45%;
+}
+
+.hero-text h1{
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:20px;
+}
+
+.hero img{
+    width:300px;
+}
+
+button{
+    background:#2da9ff;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.overview{
+    display:flex;
+    justify-content:space-around;
+    background:#2da9ff;
+    color:white;
+    padding:30px;
+}
+
+.booking-section{
+    display:flex;
+    gap:30px;
+    padding:40px;
+}
+
+.left,
+.right{
+    flex:1;
+}
+
+.service{
+    border:1px solid #ddd;
+    padding:15px;
+    margin:10px 0;
+    border-radius:10px;
+}
+
+.form{
+    margin-top:20px;
+}
+
+.form input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.quality{
+    padding:50px;
+    text-align:center;
+}
+
+.newsletter{
+    background:#2da9ff;
+    text-align:center;
+    color:white;
+    padding:40px;
+}
+
+.newsletter input{
+    padding:10px;
+    margin:10px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#f2f2f2;
+}
+
+#message{
+    color:green;
+    margin-top:10px;
+    font-weight:bold;
+}
